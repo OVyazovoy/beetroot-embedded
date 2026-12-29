@@ -4,11 +4,13 @@
 
 ## Прогрес
 
-Статуси: 🔧 у роботі · 👀 на перевірці · ✅ Done
+Статуси: 📝 каркас готовий · ⏸️ відкладено · 🔧 у роботі · 👀 на перевірці · ✅ Done
 
 | Урок | Тема | Статус | Pull request |
 |---|---|---|---|
-| | | | |
+| 1.1 | MCU та SBC: плата, пам'ять і прошивка ESP32-S3 | ⏸️ відкладено | [PR 1](https://github.com/OVyazovoy/beetroot-embedded/pull/1) |
+| 1.2 | Мультиметр, резистор і LED | 🔧 у роботі | [PR 2](https://github.com/OVyazovoy/beetroot-embedded/pull/2) |
+| 1.3 | Вступ до ESP32: програма Blink | 📝 каркас готовий | [PR 3](https://github.com/OVyazovoy/beetroot-embedded/pull/3) |
 
 Що саме зроблено, а що ні, видно в чек-листі в README кожного уроку.
 
