@@ -1,14 +1,38 @@
 #include <Arduino.h>
 
-const int LED1_PIN = 5;
-const int LED2_PIN = 6;
+const int LED_RED_PIN = 5;
+const int LED_BLUE_PIN = 6;
 
-// TODO: для кожного світлодіода свої prev, стан та інтервал (500 мс і 150 мс)
+const unsigned long RED_INTERVAL = 50;
+const unsigned long BLUE_INTERVAL = 150;
 
-void setup() {
-  // TODO: налаштуй обидва піни як виходи
+unsigned long prevRed = 0;
+bool redOn = false;
+
+unsigned long prevBlue = 0;
+bool blueOn = false;
+
+void setup()
+{
+  pinMode(LED_RED_PIN, OUTPUT);
+  pinMode(LED_BLUE_PIN, OUTPUT);
 }
 
-void loop() {
-  // TODO: незалежне блимання на millis(), без delay()
+void loop() 
+{
+  unsigned long now = millis();
+
+  if (now - prevRed >= RED_INTERVAL)
+  {
+    prevRed = now;
+    redOn = !redOn;
+    digitalWrite(LED_RED_PIN, redOn);
+  }
+
+  if (now - prevBlue >= BLUE_INTERVAL)
+  {
+    prevBlue = now;
+    blueOn = !blueOn;
+    digitalWrite(LED_BLUE_PIN, blueOn);
+  }
 }

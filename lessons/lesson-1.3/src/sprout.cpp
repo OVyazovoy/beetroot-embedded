@@ -20,11 +20,11 @@ void series(uint8_t pin, const char *name)
 
   for (int i = 0; i < ATTEMPTS; i++) // скільки спалахів?
   {
-    glow(pin, GLOW_TIME); // скільки світить?
-    delay(DELAY_TIME);    // скільки темно?
+    glow(pin, GLOW_TIME);
+    delay(DELAY_TIME);
   }
 
-  delay(PAUSE_TIME); // пауза після серії
+  delay(PAUSE_TIME);
 }
 
 void setup()
