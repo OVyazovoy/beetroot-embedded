@@ -11,6 +11,8 @@
 | 1.1 | MCU та SBC: плата, пам'ять і прошивка ESP32-S3 | ⏸️ відкладено | [PR 1](https://github.com/OVyazovoy/beetroot-embedded/pull/1) |
 | 1.2 | Мультиметр, резистор і LED | 👀 на перевірці | [PR 2](https://github.com/OVyazovoy/beetroot-embedded/pull/2) |
 | 1.3 | Вступ до ESP32: програма Blink | 👀 на перевірці | [PR 3](https://github.com/OVyazovoy/beetroot-embedded/pull/3) |
+| 1.4 | C++ для MCU: пам'ять, макроси, enum class | 🔧 у роботі | [PR 4](https://github.com/OVyazovoy/beetroot-embedded/pull/4) |
+| 1.5 | Брязкіт кнопки: 10 натискань | 📝 каркас готовий | [PR 5](https://github.com/OVyazovoy/beetroot-embedded/pull/5) |
 
 Що саме зроблено, а що ні, видно в чек-листі в README кожного уроку.
 
